@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vista de Libros</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <style>
+        /* Estilos básicos para mejor visualización y simular la carga */
+        body { font-family: sans-serif; }
+        .main { padding: 20px; }
+        .view-container { margin-bottom: 20px; text-align: right; }
+        .loading-row { text-align: center; }
+        .loading-cell { padding: 20px; }
+        .fa-spin { animation: fa-spin 2s infinite linear; }
+        .table { width: 100%; border-collapse: collapse; }
+        .table th, .table td { border: 1px solid #ccc; padding: 10px; text-align: left; }
+    </style>
+</head>
+<body>
+
+    <main class="main">
+        <div class="view" id="books-view">
+            <div class="view-container">
+                <button type="button" aria-label="Sincronizar">
+                    <i class="fas fa-sync-alt"></i>
+                </button>
+            </div>
+        </div>
+
+        <div class="content">
+            <div class="table-container">
+                <table class="table">
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Título</th>
+                            <th>Autor</th>
+                            <th>Acciones</th>
+                        </tr>
+                    </thead>
+                    <tbody id="books-tbody">
+                        <tr class="loading-row">
+                            <td colspan="4" class="loading-cell">
+                                <div class="loading">
+                                    <i class="fas fa-spinner fa-spin"></i> Cargando libros...
+                                </div>
+                            </td>
+                        </tr>
+                        
+                        <tr>
+                            <td>101</td>
+                            <td>Cien Años de Soledad</td>
+                            <td>Gabriel García Márquez</td>
+                            <td>
+                                <button type="button">Editar</button>
+                                <button type="button">Eliminar</button>
+                            </td>
+                        </tr>
+
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </main>
+
+</body>
+</html>
